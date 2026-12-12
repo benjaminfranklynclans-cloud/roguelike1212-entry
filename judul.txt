@@ -1,0 +1,1 @@
+EMBERFALL SPIRE: 12-floor roguelike deckbuilder, 3 energy, draw 5, 14 cards, exact enemy intents, draft 1-of-3, 6 relics, branching map, boss

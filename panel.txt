@@ -1,0 +1,4 @@
+Panel juri lokal 12 Des 2026: duel vs artefak juara 1 best-card-game-20261122-1826 (WAGGLE), penilai Gemini, 2 urutan.
+Urutan 1 (kita=A): WINNER A. Urutan 2 (kita=B): WINNER B. Skor duel 2/2, theta=1.0 interval lebar (n=2).
+Rubrik sampul 448px: tangan kartu terlihat YA, energi YA, intent persis YA, relik YA, nama musuh YA.
+VONIS: LOLOS

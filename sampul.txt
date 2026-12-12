@@ -1,0 +1,2 @@
+SAMPUL: OK
+Dilihat 1280px dan 448px: tangan 5 kartu, orb energi, intent ATTACK 11/BLOCK 8, nama musuh terbaca.

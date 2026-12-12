@@ -1,0 +1,1 @@
+requirements kit: game statis offline, main.ts, vendor/makefun-game.ts, 3 screenshot

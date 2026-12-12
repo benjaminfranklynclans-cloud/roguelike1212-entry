@@ -1,0 +1,3 @@
+terpakai: 0
+maks: 10
+can_submit: true (API quota 12 Des 2026)
