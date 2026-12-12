@@ -166,7 +166,7 @@ function hud(){const t=`❤️ ${S.hp}/${S.maxhp}`,g=`🪙 ${S.gold} gold`,
   r=S.relics.length?S.relics.map(x=>x.icon).join(' '):'no relics',d=`🎴 deck ${S.deck.length}`;
   $('hud-hp').textContent=t;$('hud-gold').textContent=g;$('relics').textContent=r;$('hud-deck').textContent=d;
   $('f-hp').textContent=t;$('f-gold').textContent=g;$('f-relics').textContent=r;
-  $('f-floor').textContent=`🏯 Floor ${S.floor+1} / 12`;}
+  $('f-floor').textContent=`🏯 Floor ${S.floor+1} / 12${F&&F.turn?` · Turn ${F.turn}`:''}`;}
 const NODEICON={fight:'⚔️',elite:'💀',rest:'🔥',shop:'🛒',event:'❓',boss:'👹'};
 function showMap(){show('scr-map');hud();const wrap=$('mapwrap');
   wrap.querySelectorAll('.node').forEach(n=>n.remove());const svg=$('maplines');svg.innerHTML='';
